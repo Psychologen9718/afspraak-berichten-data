@@ -52,8 +52,8 @@
         "zo": null
       },
       "kleur": "#E8A838",
-      "status": "niet_inplannen",
-      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2026 op Bimre, in 2027 aan de Willemparksweg.\n\neven adem pauze nodig voor intakes. Niet inplannen voor komende week daarna weer in de lucht komen bij Ids",
+      "status": "bijzonder_inplannen",
+      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2026 op Bimre, in 2027 aan de Willemparksweg.\n\nVrijdag 4-12, 3 mensen in de ochtend inplannen. Let op moeten weten dat ze voor de rest alleen maar willemparksweg zijn.",
       "inplannen": true
     },
     "m004": {
@@ -1334,7 +1334,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 92,
+  "volgnummer_teller": 93,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1382,8 +1382,8 @@
         "zo": null
       },
       "kleur": "#E8A838",
-      "status": "niet_inplannen",
-      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2026 op Bimre, in 2027 aan de Willemparksweg.\n\neven adem pauze nodig voor intakes. Niet inplannen voor komende week daarna weer in de lucht komen bij Ids"
+      "status": "bijzonder_inplannen",
+      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2026 op Bimre, in 2027 aan de Willemparksweg.\n\nVrijdag 4-12, 3 mensen in de ochtend inplannen. Let op moeten weten dat ze voor de rest alleen maar willemparksweg zijn."
     },
     "Barbara Loomans": {
       "locatie": "Radesingel 6",
@@ -1882,15 +1882,8 @@
     }
   },
   "laatst_bijgewerkt": "2026-11-30",
-  "opgeslagen_op": "2026-11-30T14:24:18",
+  "opgeslagen_op": "2026-11-30T14:25:22",
   "wijzigingen": [
-    {
-      "id": 27,
-      "tijdstip": "2026-09-30T08:47:40",
-      "regels": [
-        "Nieuwe app-versie beschikbaar: v1.1.0"
-      ]
-    },
     {
       "id": 28,
       "tijdstip": "2026-09-30T16:01:15",
@@ -2285,6 +2278,14 @@
       "tijdstip": "2026-11-25T09:10:01",
       "regels": [
         "Nieuwe app-versie beschikbaar: v1.2.2"
+      ]
+    },
+    {
+      "id": 93,
+      "tijdstip": "2026-11-30T14:25:22",
+      "regels": [
+        "Status van Annemarie Speel: Niet inplannen → Bijzonder inplannen",
+        "Notitie bij Annemarie Speel: \"GZ-psycholoog in opleiding tot Psychotherapeut. \nW…\" → \"GZ-psycholoog in opleiding tot Psychotherapeut. \nW…\""
       ]
     }
   ]
