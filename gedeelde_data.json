@@ -1322,9 +1322,19 @@
       "titel": "Leanne Gaat weg!",
       "tekst": "Leanne gaat ons helaas verlaten per 1-2-2026.",
       "belangrijk": true
+    },
+    {
+      "id": 92,
+      "datum": "2026-11-30",
+      "titel": "Annemarie 3 intakes Vrijdag ochtend 4-12",
+      "tekst": "Er kunnen 3 Intakes Worden ingepland bij Annemarie vrijdag ochtend. Deze moeten wel op de hoogte zijn dat ze de rest van hun traject bij WIllemparksweg doen.",
+      "belangrijk": true,
+      "medewerkers": [
+        "m003"
+      ]
     }
   ],
-  "volgnummer_teller": 91,
+  "volgnummer_teller": 92,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1872,7 +1882,7 @@
     }
   },
   "laatst_bijgewerkt": "2026-11-30",
-  "opgeslagen_op": "2026-11-30T14:23:11",
+  "opgeslagen_op": "2026-11-30T14:24:18",
   "wijzigingen": [
     {
       "id": 27,
