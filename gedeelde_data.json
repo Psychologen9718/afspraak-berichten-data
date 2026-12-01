@@ -17,7 +17,8 @@
       },
       "kleur": "#E8A838",
       "status": "niet_inplannen",
-      "notitie": ""
+      "notitie": "1 Februari Start voor nu (01-12-2026)",
+      "inplannen": true
     },
     "m002": {
       "naam": "Anna Creemers",
@@ -1334,7 +1335,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 93,
+  "volgnummer_teller": 94,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1353,7 +1354,7 @@
       },
       "kleur": "#E8A838",
       "status": "niet_inplannen",
-      "notitie": ""
+      "notitie": "1 Februari Start voor nu (01-12-2026)"
     },
     "Anna Creemers": {
       "locatie": "Jan Tooropstraat 44",
@@ -1881,16 +1882,9 @@
       "notitie": "Masterpsycholoog\nRB = Kawa Al Ali \n\nWerkt vanaf 30-10 3 dagen en 4 cliënten per dan. Dinsdag komterbij\nWil liever geen Cliënten die in Meerstad zelf wonen"
     }
   },
-  "laatst_bijgewerkt": "2026-11-30",
-  "opgeslagen_op": "2026-11-30T14:25:22",
+  "laatst_bijgewerkt": "2026-12-01",
+  "opgeslagen_op": "2026-12-01T09:32:50",
   "wijzigingen": [
-    {
-      "id": 28,
-      "tijdstip": "2026-09-30T16:01:15",
-      "regels": [
-        "Template toegevoegd: \"Geen Klik Gesprek Aanvraag\""
-      ]
-    },
     {
       "id": 29,
       "tijdstip": "2026-09-30T16:01:48",
@@ -2286,6 +2280,13 @@
       "regels": [
         "Status van Annemarie Speel: Niet inplannen → Bijzonder inplannen",
         "Notitie bij Annemarie Speel: \"GZ-psycholoog in opleiding tot Psychotherapeut. \nW…\" → \"GZ-psycholoog in opleiding tot Psychotherapeut. \nW…\""
+      ]
+    },
+    {
+      "id": 94,
+      "tijdstip": "2026-12-01T09:32:50",
+      "regels": [
+        "Notitie bij Alan Rodic: (leeg) → \"1 Februari Start voor nu (01-12-2026)\""
       ]
     }
   ]
