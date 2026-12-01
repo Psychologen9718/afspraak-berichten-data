@@ -312,7 +312,8 @@
       },
       "kleur": "#4A90D9",
       "status": "bijzonder_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Marieke van der Meer\n\nMomenteel niet inplannen, geen druk opzetten. Plant zelf grotendeels door."
+      "notitie": "Masterpsycholoog\nRB = Marieke van der Meer\n\nLeanne gaat stoppen 1 Februari 2027",
+      "inplannen": true
     },
     "m018": {
       "naam": "Maret van der vlies",
@@ -1337,7 +1338,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 97,
+  "volgnummer_teller": 98,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1581,7 +1582,7 @@
       },
       "kleur": "#4A90D9",
       "status": "bijzonder_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Marieke van der Meer\n\nMomenteel niet inplannen, geen druk opzetten. Plant zelf grotendeels door."
+      "notitie": "Masterpsycholoog\nRB = Marieke van der Meer\n\nLeanne gaat stoppen 1 Februari 2027"
     },
     "Maret van der vlies": {
       "locatie": "Jan Tooropstraat 44",
@@ -1855,15 +1856,8 @@
     }
   },
   "laatst_bijgewerkt": "2026-12-01",
-  "opgeslagen_op": "2026-12-01T09:38:36",
+  "opgeslagen_op": "2026-12-01T09:40:46",
   "wijzigingen": [
-    {
-      "id": 35,
-      "tijdstip": "2026-10-13T14:28:28",
-      "regels": [
-        "Status van Fleur van Harmelen: Niet inplannen → Wel inplannen"
-      ]
-    },
     {
       "id": 36,
       "tijdstip": "2026-10-13T14:40:30",
@@ -2261,6 +2255,13 @@
       "regels": [
         "Fleur van Harmelen is niet meer actief",
         "Fleur van Harmelen wordt niet meer getoond bij inplannen"
+      ]
+    },
+    {
+      "id": 98,
+      "tijdstip": "2026-12-01T09:40:46",
+      "regels": [
+        "Notitie bij Leanne Bruin: \"Masterpsycholoog\nRB = Marieke van der Meer\n\nMoment…\" → \"Masterpsycholoog\nRB = Marieke van der Meer\n\nLeanne…\""
       ]
     }
   ]
