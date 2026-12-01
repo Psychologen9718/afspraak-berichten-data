@@ -594,7 +594,7 @@
     "m033": {
       "naam": "Valerie Seiffers",
       "functie": "behandelaar",
-      "actief": true,
+      "actief": false,
       "locatie": "Jan Tooropstraat 44",
       "locaties_per_dag": {
         "ma": null,
@@ -607,7 +607,8 @@
       },
       "kleur": "#E05555",
       "status": "niet_inplannen",
-      "notitie": ""
+      "notitie": "",
+      "inplannen": false
     },
     "m034": {
       "naam": "Wesley Kruise",
@@ -1340,7 +1341,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 101,
+  "volgnummer_teller": 102,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1766,21 +1767,6 @@
       "status": "bijzonder_inplannen",
       "notitie": "RB = Sammy Peter\n\nOp het moment geen normale intakes inplannen, Tommy Moet voor de GZ opleiding 50% normale trajecten en 50% Psychodiagnostiek uitvoeren. Hierom worden de komende tijd alleen psychodiagnostiek trajecten bij hem ingepland.\n\nTraject inplannen is:\n1ste week: 1 uur (intake/kennismaking)\n2de week: 2 uur (Testen)\n3de week: 2 uur (Testen) \n4de week: Niks (uitwerktijd)\n5de week: 1 uur (Terugkoppeling)"
     },
-    "Valerie Seiffers": {
-      "locatie": "Jan Tooropstraat 44",
-      "locaties_per_dag": {
-        "ma": null,
-        "di": null,
-        "wo": null,
-        "do": null,
-        "vr": null,
-        "za": null,
-        "zo": null
-      },
-      "kleur": "#E05555",
-      "status": "niet_inplannen",
-      "notitie": ""
-    },
     "Wesley Kruise": {
       "locatie": "Radesingel 6",
       "locaties_per_dag": {
@@ -1813,15 +1799,8 @@
     }
   },
   "laatst_bijgewerkt": "2026-12-01",
-  "opgeslagen_op": "2026-12-01T09:54:00",
+  "opgeslagen_op": "2026-12-01T09:56:02",
   "wijzigingen": [
-    {
-      "id": 40,
-      "tijdstip": "2026-10-15T12:14:27",
-      "regels": [
-        "Nieuwe behandelaar toegevoegd: Annemarie Speel"
-      ]
-    },
     {
       "id": 41,
       "tijdstip": "2026-10-15T12:20:17",
@@ -2222,6 +2201,14 @@
       "regels": [
         "Sanae Fatouh is niet meer actief",
         "Sanae Fatouh wordt niet meer getoond bij inplannen"
+      ]
+    },
+    {
+      "id": 102,
+      "tijdstip": "2026-12-01T09:56:02",
+      "regels": [
+        "Valerie Seiffers is niet meer actief",
+        "Valerie Seiffers wordt niet meer getoond bij inplannen"
       ]
     }
   ]
