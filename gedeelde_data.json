@@ -483,7 +483,7 @@
     "m027": {
       "naam": "Ruben Stam",
       "functie": "behandelaar",
-      "actief": true,
+      "actief": false,
       "locatie": "Florijn 5A",
       "locaties_per_dag": {
         "ma": null,
@@ -497,7 +497,7 @@
       "kleur": "#FF69B4",
       "status": "wel_inplannen",
       "notitie": "Masterpsycholoog\nRB = Kawa Al Ali\n\nGaat eind November uit dienst\n\nRuben gaat uit dienst per 1 December. Dit betekent dat hij intakes doet en deze vervolgens overdraagt aan andere behandelaren. Ook werkt hij nu op donderdag als psycholoog. Hij heeft niet meer zijn POH dag. Hij werkt alle dagen op Florijn 5a",
-      "inplannen": true
+      "inplannen": false
     },
     "m028": {
       "naam": "Sammy Peter",
@@ -1339,7 +1339,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 99,
+  "volgnummer_teller": 100,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1705,21 +1705,6 @@
       "status": "niet_inplannen",
       "notitie": "Seksuloog en Systeemtherapeut. Werkt voor eigen praktijk, als zzper bij ons in dienst"
     },
-    "Ruben Stam": {
-      "locatie": "Florijn 5A",
-      "locaties_per_dag": {
-        "ma": null,
-        "di": null,
-        "wo": null,
-        "do": null,
-        "vr": null,
-        "za": null,
-        "zo": null
-      },
-      "kleur": "#FF69B4",
-      "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Kawa Al Ali\n\nGaat eind November uit dienst\n\nRuben gaat uit dienst per 1 December. Dit betekent dat hij intakes doet en deze vervolgens overdraagt aan andere behandelaren. Ook werkt hij nu op donderdag als psycholoog. Hij heeft niet meer zijn POH dag. Hij werkt alle dagen op Florijn 5a"
-    },
     "Sammy Peter": {
       "locatie": "Geen vaste locatie",
       "locaties_per_dag": {
@@ -1842,15 +1827,8 @@
     }
   },
   "laatst_bijgewerkt": "2026-12-01",
-  "opgeslagen_op": "2026-12-01T09:52:01",
+  "opgeslagen_op": "2026-12-01T09:52:07",
   "wijzigingen": [
-    {
-      "id": 37,
-      "tijdstip": "2026-10-13T14:41:53",
-      "regels": [
-        "Notitie bij Fleur van Harmelen: \"Master Psycholoog\nRB = Hester\n\nWel weer inplannen,…\" → \"Master Psycholoog\nRB = Hester\n\nWel weer inplannen,…\""
-      ]
-    },
     {
       "id": 38,
       "tijdstip": "2026-10-15T12:06:20",
@@ -2249,6 +2227,14 @@
       "regels": [
         "Romee van der vlies is niet meer actief",
         "Romee van der vlies wordt niet meer getoond bij inplannen"
+      ]
+    },
+    {
+      "id": 100,
+      "tijdstip": "2026-12-01T09:52:07",
+      "regels": [
+        "Ruben Stam is niet meer actief",
+        "Ruben Stam wordt niet meer getoond bij inplannen"
       ]
     }
   ]
