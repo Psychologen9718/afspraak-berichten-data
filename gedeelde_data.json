@@ -520,7 +520,7 @@
     "m029": {
       "naam": "Sanae Fatouh",
       "functie": "behandelaar",
-      "actief": true,
+      "actief": false,
       "locatie": "Jan Tooropstraat 44",
       "locaties_per_dag": {
         "ma": null,
@@ -533,7 +533,8 @@
       },
       "kleur": "#E05555",
       "status": "niet_inplannen",
-      "notitie": ""
+      "notitie": "",
+      "inplannen": false
     },
     "m030": {
       "naam": "Sanne Vink",
@@ -1339,7 +1340,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 100,
+  "volgnummer_teller": 101,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1720,21 +1721,6 @@
       "status": "niet_inplannen",
       "notitie": ""
     },
-    "Sanae Fatouh": {
-      "locatie": "Jan Tooropstraat 44",
-      "locaties_per_dag": {
-        "ma": null,
-        "di": null,
-        "wo": null,
-        "do": null,
-        "vr": null,
-        "za": null,
-        "zo": null
-      },
-      "kleur": "#E05555",
-      "status": "niet_inplannen",
-      "notitie": ""
-    },
     "Sanne Vink": {
       "locatie": "Radesingel 6",
       "locaties_per_dag": {
@@ -1827,15 +1813,8 @@
     }
   },
   "laatst_bijgewerkt": "2026-12-01",
-  "opgeslagen_op": "2026-12-01T09:52:07",
+  "opgeslagen_op": "2026-12-01T09:54:00",
   "wijzigingen": [
-    {
-      "id": 38,
-      "tijdstip": "2026-10-15T12:06:20",
-      "regels": [
-        "Notitie bij Salland (LET OP, ZIE OMSCHRIJVING): \"Altijd ids op de hoogte stellen als je dit inplant\" → \"Altijd ids op de hoogte stellen als je dit inplant…\""
-      ]
-    },
     {
       "id": 40,
       "tijdstip": "2026-10-15T12:14:27",
@@ -2235,6 +2214,14 @@
       "regels": [
         "Ruben Stam is niet meer actief",
         "Ruben Stam wordt niet meer getoond bij inplannen"
+      ]
+    },
+    {
+      "id": 101,
+      "tijdstip": "2026-12-01T09:54:00",
+      "regels": [
+        "Sanae Fatouh is niet meer actief",
+        "Sanae Fatouh wordt niet meer getoond bij inplannen"
       ]
     }
   ]
