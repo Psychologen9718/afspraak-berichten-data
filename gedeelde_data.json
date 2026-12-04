@@ -1195,7 +1195,7 @@
     {
       "naam": "CZ",
       "status": "prioriteit",
-      "notitie": "INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE HAND VAN SCHEMA. \nDEZE EERST SAMEN MET ZILVEREN KRUIS EN DAARNA PAS VGZ, MENZIS EN OVERIGE\n\nCZ alleen inplannen bij Master Psychologen.nl.\n\nValt ook onder: OHRA en Nationale Nederlanden"
+      "notitie": "INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE HAND VAN SCHEMA. \nALTIJD EERST INPLANNEN \n\nCZnormaliter alleen inplannen bij Master Psychologen.nl. LET OP!: Tot eind dit jaar mag ook bij GZ Psychologen inplannen in verband met zorgplafond spreiding.\n\nValt ook onder: OHRA en Nationale Nederlanden"
     },
     {
       "naam": "Menzis",
@@ -1209,8 +1209,8 @@
     },
     {
       "naam": "Zilveren Kruis",
-      "status": "prioriteit",
-      "notitie": "INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE HAND VAN SCHEMA. \nDEZE EERST SAMEN MET CZ EN DAARNA PAS VGZ, MENZIS EN OVERIGE\n\nAlleen inplannen als het moet\nHieronder vallen:\n- FBTO\n- De Friesland\n- Interpolis\n- Zilveren Kruis"
+      "status": "normaal",
+      "notitie": "INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE HAND VAN SCHEMA. \n\n\nAlleen inplannen als het moet\nHieronder vallen:\n- FBTO\n- De Friesland\n- Interpolis\n- Zilveren Kruis"
     },
     {
       "naam": "DSW",
@@ -1341,7 +1341,7 @@
       ]
     }
   ],
-  "volgnummer_teller": 103,
+  "volgnummer_teller": 104,
   "app_update": {
     "versie": "1.2.2",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1798,16 +1798,9 @@
       "notitie": "Masterpsycholoog\nRB = Kawa Al Ali \n\nWerkt vanaf 30-10 3 dagen en 4 cliënten per dan. Dinsdag komterbij\nWil liever geen Cliënten die in Meerstad zelf wonen"
     }
   },
-  "laatst_bijgewerkt": "2026-12-01",
-  "opgeslagen_op": "2026-12-01T15:12:56",
+  "laatst_bijgewerkt": "2026-12-04",
+  "opgeslagen_op": "2026-12-04T10:32:03",
   "wijzigingen": [
-    {
-      "id": 42,
-      "tijdstip": "2026-10-15T12:20:43",
-      "regels": [
-        "Nieuwe behandelaar toegevoegd: Marlous Westra"
-      ]
-    },
     {
       "id": 43,
       "tijdstip": "2026-10-16T11:40:10",
@@ -2209,6 +2202,15 @@
       "tijdstip": "2026-12-01T15:12:56",
       "regels": [
         "Template \"Afwijzing Diagnostiek\" gewijzigd"
+      ]
+    },
+    {
+      "id": 104,
+      "tijdstip": "2026-12-04T10:32:03",
+      "regels": [
+        "Notitie bij CZ: \"INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE H…\" → \"INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE H…\"",
+        "Zilveren Kruis: Prioriteit → Normaal",
+        "Notitie bij Zilveren Kruis: \"INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE H…\" → \"INPLANNEN AAN DE HAND VAN SCHEMAINPLANNEN AAN DE H…\""
       ]
     }
   ]
