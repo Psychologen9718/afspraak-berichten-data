@@ -55,7 +55,7 @@
       },
       "kleur": "#E8A838",
       "status": "bijzonder_inplannen",
-      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2026 op Bimre, in 2027 aan de Willemparksweg.\n\nVrijdag 4-12, 3 mensen in de ochtend inplannen. Let op moeten weten dat ze voor de rest alleen maar willemparksweg zijn.",
+      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2027 op Bimre, in 2027 aan de Willemparksweg.",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -75,7 +75,7 @@
       },
       "kleur": "#7B68EE",
       "status": "bijzonder_inplannen",
-      "notitie": "Heeft voornamelijk eigen agenda in beheer. Kijken of zij overduidelijke gaten heeft in agenda. Zal vaak vragen of wij iets voor haar kunnen doen. Dit kan/moet zij vaak zelf doen dus let hier op.\n\nMaster Psycholoog.\nRB = Kawa",
+      "notitie": "Heeft voornamelijk eigen agenda in beheer. Kijken of zij overduidelijke gaten heeft in agenda. Zal vaak vragen of wij iets voor haar kunnen doen. Dit kan/moet zij vaak zelf doen dus let hier op.",
       "inplannen": true,
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "m013"
@@ -96,7 +96,7 @@
       },
       "kleur": "#E8A838",
       "status": "wel_inplannen",
-      "notitie": "Master Psycholoog.\nRB = Sammy Peter\n\n6 Cliënten per dag.",
+      "notitie": "6 Cliënten per dag.",
       "inplannen": true,
       "regiebehandelaar": "m028",
       "beroep": "Master Psycholoog"
@@ -117,7 +117,7 @@
       },
       "kleur": "#4A90D9",
       "status": "wel_inplannen",
-      "notitie": "Master Psycholoog. \nRB = Marlous",
+      "notitie": "LIefst maar 1 engelse intake per dag",
       "inplannen": true,
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "m020"
@@ -157,7 +157,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "GZ-Psycholoog\nMaandag 3 CL\nDinsdag en donderdag 5 CL",
+      "notitie": "Maandag 3 CL\nDinsdag en donderdag 5 CL",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -197,7 +197,7 @@
       },
       "kleur": "#4A90D9",
       "status": "niet_inplannen",
-      "notitie": "",
+      "notitie": "Heeft eigen agenda in beheer. Komt zelf in de lucht als ze ruimte heeft. Als je verwijzing hebt voor Hester kan je haar altijd voor benaderen. Zij pakt het dan meestal zelf verder op",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -217,7 +217,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Sammy Peter\n\n6 Cliënten op een dag\nLET OP: Als er Werkbegeleiding, Intervisie/Supervie en Werkoverleg in dezelfde week zijn hoeft hij 1 CL minder te zien.",
+      "notitie": "6 Cliënten op een dag\nLET OP: Als er Werkbegeleiding, Intervisie/Supervie en Werkoverleg in dezelfde week zijn hoeft hij 1 CL minder te zien.",
       "inplannen": true,
       "beroep": "Master Psycholoog"
     },
@@ -236,8 +236,8 @@
         "zo": null
       },
       "kleur": "#50C878",
-      "status": "bijzonder_inplannen",
-      "notitie": "GZ-psychloog - ZZPer\n\nVoornamelijke makkelijkere Trajecten inplannen\nBoven aan zijn agenda is per week te zien op welke momenten dat hij cliënten wil zien en hoeveel hij werkt.",
+      "status": "niet_inplannen",
+      "notitie": "GZ-psychloog - ZZPer\n\nVoornamelijke makkelijkere Trajecten inplannen\nBoven aan zijn agenda is per week te zien op welke momenten dat hij cliënten wil zien en hoeveel hij werkt.\nHeeft Intake stop aangevraagd 4-12-2026",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -394,7 +394,7 @@
       },
       "kleur": "#4A90D9",
       "status": "niet_inplannen",
-      "notitie": "GZ-Psycholoog.\nRegiebehandelaar van Eva\n\nEven adem pauze nodig voor intakes. Niet inplannen voor komende week daarna weer in de lucht komen bij Ids",
+      "notitie": "Even adem pauze nodig voor intakes.",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -434,7 +434,7 @@
       },
       "kleur": "#50C878",
       "status": "niet_inplannen",
-      "notitie": "NIeuwe GZ-Psycholoog (ZZP)\n\nWerkt maandag op Meerstad en Vrijdag op HW mesdagstraat\n\nNIet inplannen tot nader bericht (Twan 26-10-2026)\nRegie behandelaar van Ytsje",
+      "notitie": "ZZP\n\nWerkt maandag op Meerstad en Vrijdag op HW mesdagstraat\n\nNIet inplannen tot nader bericht (Twan 26-10-2026)\nRegie behandelaar van Ytsje",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -454,7 +454,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "GZ-psycholoog",
+      "notitie": "",
       "inplannen": true,
       "beroep": "GZ-psycholoog"
     },
@@ -494,7 +494,7 @@
       },
       "kleur": "#50C878",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Johan Mostertman\n\nIndien problemen over de mail, Ids telefonisch contact laten zoeken met Peter",
+      "notitie": "Indien problemen over de mail, Ids telefonisch contact laten zoeken met Peter",
       "inplannen": true,
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "m012"
@@ -633,7 +633,7 @@
       },
       "kleur": "#4A90D9",
       "status": "bijzonder_inplannen",
-      "notitie": "RB = Sammy Peter\n\nOp het moment geen normale intakes inplannen, Tommy Moet voor de GZ opleiding 50% normale trajecten en 50% Psychodiagnostiek uitvoeren. Hierom worden de komende tijd alleen psychodiagnostiek trajecten bij hem ingepland.\n\nTraject inplannen is:\n1ste week: 1 uur (intake/kennismaking)\n2de week: 2 uur (Testen)\n3de week: 2 uur (Testen) \n4de week: Niks (uitwerktijd)\n5de week: 1 uur (Terugkoppeling)",
+      "notitie": "Op het moment geen normale intakes inplannen, Tommy Moet voor de GZ opleiding 50% normale trajecten en 50% Psychodiagnostiek uitvoeren. Hierom worden de komende tijd alleen psychodiagnostiek trajecten bij hem ingepland.\n\nTraject inplannen is:\n1ste week: 1 uur (intake/kennismaking)\n2de week: 2 uur (Testen)\n3de week: 2 uur (Testen) \n4de week: Niks (uitwerktijd)\n5de week: 1 uur (Terugkoppeling)",
       "inplannen": true,
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "m028"
@@ -673,7 +673,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Kyria Kruize",
+      "notitie": "",
       "inplannen": true,
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "m016"
@@ -694,7 +694,7 @@
       },
       "kleur": "#50C878",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Kawa Al Ali \n\nWerkt vanaf 30-10 3 dagen en 4 cliënten per dan. Dinsdag komterbij\nWil liever geen Cliënten die in Meerstad zelf wonen",
+      "notitie": "Wil liever geen Cliënten die in Meerstad zelf wonen",
       "inplannen": true,
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "m022"
@@ -734,7 +734,7 @@
       },
       "kleur": "#888888",
       "status": "niet_inplannen",
-      "notitie": "",
+      "notitie": "ZZPer werkzaam in Eelde, Levert voornamelijke eigen cliënten aan",
       "inplannen": false,
       "beroep": "GZ-psycholoog"
     },
@@ -1389,9 +1389,9 @@
       "belangrijk": true
     }
   ],
-  "volgnummer_teller": 106,
+  "volgnummer_teller": 107,
   "app_update": {
-    "versie": "1.2.2",
+    "versie": "1.3.0",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
   },
   "behandelaars": {
@@ -1423,7 +1423,7 @@
       },
       "kleur": "#E8A838",
       "status": "bijzonder_inplannen",
-      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2026 op Bimre, in 2027 aan de Willemparksweg.\n\nVrijdag 4-12, 3 mensen in de ochtend inplannen. Let op moeten weten dat ze voor de rest alleen maar willemparksweg zijn.",
+      "notitie": "GZ-psycholoog in opleiding tot Psychotherapeut. \nWerkt tot 1-1-2027 op Bimre, in 2027 aan de Willemparksweg.",
       "beroep": "GZ-psycholoog"
     },
     "Barbara Loomans": {
@@ -1439,7 +1439,7 @@
       },
       "kleur": "#7B68EE",
       "status": "bijzonder_inplannen",
-      "notitie": "Heeft voornamelijk eigen agenda in beheer. Kijken of zij overduidelijke gaten heeft in agenda. Zal vaak vragen of wij iets voor haar kunnen doen. Dit kan/moet zij vaak zelf doen dus let hier op.\n\nMaster Psycholoog.\nRB = Kawa",
+      "notitie": "Heeft voornamelijk eigen agenda in beheer. Kijken of zij overduidelijke gaten heeft in agenda. Zal vaak vragen of wij iets voor haar kunnen doen. Dit kan/moet zij vaak zelf doen dus let hier op.",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Kawa Al Ali"
     },
@@ -1456,7 +1456,7 @@
       },
       "kleur": "#E8A838",
       "status": "wel_inplannen",
-      "notitie": "Master Psycholoog.\nRB = Sammy Peter\n\n6 Cliënten per dag.",
+      "notitie": "6 Cliënten per dag.",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Sammy Peter"
     },
@@ -1473,7 +1473,7 @@
       },
       "kleur": "#4A90D9",
       "status": "wel_inplannen",
-      "notitie": "Master Psycholoog. \nRB = Marlous",
+      "notitie": "LIefst maar 1 engelse intake per dag",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Marlous Westra"
     },
@@ -1507,7 +1507,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "GZ-Psycholoog\nMaandag 3 CL\nDinsdag en donderdag 5 CL",
+      "notitie": "Maandag 3 CL\nDinsdag en donderdag 5 CL",
       "beroep": "GZ-psycholoog"
     },
     "Hanriette visser": {
@@ -1539,7 +1539,7 @@
       },
       "kleur": "#4A90D9",
       "status": "niet_inplannen",
-      "notitie": "",
+      "notitie": "Heeft eigen agenda in beheer. Komt zelf in de lucht als ze ruimte heeft. Als je verwijzing hebt voor Hester kan je haar altijd voor benaderen. Zij pakt het dan meestal zelf verder op",
       "beroep": "GZ-psycholoog"
     },
     "Joep van den Brink": {
@@ -1555,7 +1555,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Sammy Peter\n\n6 Cliënten op een dag\nLET OP: Als er Werkbegeleiding, Intervisie/Supervie en Werkoverleg in dezelfde week zijn hoeft hij 1 CL minder te zien.",
+      "notitie": "6 Cliënten op een dag\nLET OP: Als er Werkbegeleiding, Intervisie/Supervie en Werkoverleg in dezelfde week zijn hoeft hij 1 CL minder te zien.",
       "beroep": "Master Psycholoog"
     },
     "Johan Mostertman": {
@@ -1570,8 +1570,8 @@
         "zo": null
       },
       "kleur": "#50C878",
-      "status": "bijzonder_inplannen",
-      "notitie": "GZ-psychloog - ZZPer\n\nVoornamelijke makkelijkere Trajecten inplannen\nBoven aan zijn agenda is per week te zien op welke momenten dat hij cliënten wil zien en hoeveel hij werkt.",
+      "status": "niet_inplannen",
+      "notitie": "GZ-psychloog - ZZPer\n\nVoornamelijke makkelijkere Trajecten inplannen\nBoven aan zijn agenda is per week te zien op welke momenten dat hij cliënten wil zien en hoeveel hij werkt.\nHeeft Intake stop aangevraagd 4-12-2026",
       "beroep": "GZ-psycholoog",
       "regie_van": [
         "Peter Huls"
@@ -1693,7 +1693,7 @@
       },
       "kleur": "#4A90D9",
       "status": "niet_inplannen",
-      "notitie": "GZ-Psycholoog.\nRegiebehandelaar van Eva\n\nEven adem pauze nodig voor intakes. Niet inplannen voor komende week daarna weer in de lucht komen bij Ids",
+      "notitie": "Even adem pauze nodig voor intakes.",
       "beroep": "GZ-psycholoog",
       "regie_van": [
         "Eva Bollema"
@@ -1728,7 +1728,7 @@
       },
       "kleur": "#50C878",
       "status": "niet_inplannen",
-      "notitie": "NIeuwe GZ-Psycholoog (ZZP)\n\nWerkt maandag op Meerstad en Vrijdag op HW mesdagstraat\n\nNIet inplannen tot nader bericht (Twan 26-10-2026)\nRegie behandelaar van Ytsje",
+      "notitie": "ZZP\n\nWerkt maandag op Meerstad en Vrijdag op HW mesdagstraat\n\nNIet inplannen tot nader bericht (Twan 26-10-2026)\nRegie behandelaar van Ytsje",
       "beroep": "GZ-psycholoog",
       "regie_van": [
         "Ytsje Van Stiphout-Oosterhaven"
@@ -1747,7 +1747,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "GZ-psycholoog",
+      "notitie": "",
       "beroep": "GZ-psycholoog"
     },
     "Nisrine Ben Haddou": {
@@ -1779,7 +1779,7 @@
       },
       "kleur": "#50C878",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Johan Mostertman\n\nIndien problemen over de mail, Ids telefonisch contact laten zoeken met Peter",
+      "notitie": "Indien problemen over de mail, Ids telefonisch contact laten zoeken met Peter",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Johan Mostertman"
     },
@@ -1864,7 +1864,7 @@
       },
       "kleur": "#4A90D9",
       "status": "bijzonder_inplannen",
-      "notitie": "RB = Sammy Peter\n\nOp het moment geen normale intakes inplannen, Tommy Moet voor de GZ opleiding 50% normale trajecten en 50% Psychodiagnostiek uitvoeren. Hierom worden de komende tijd alleen psychodiagnostiek trajecten bij hem ingepland.\n\nTraject inplannen is:\n1ste week: 1 uur (intake/kennismaking)\n2de week: 2 uur (Testen)\n3de week: 2 uur (Testen) \n4de week: Niks (uitwerktijd)\n5de week: 1 uur (Terugkoppeling)",
+      "notitie": "Op het moment geen normale intakes inplannen, Tommy Moet voor de GZ opleiding 50% normale trajecten en 50% Psychodiagnostiek uitvoeren. Hierom worden de komende tijd alleen psychodiagnostiek trajecten bij hem ingepland.\n\nTraject inplannen is:\n1ste week: 1 uur (intake/kennismaking)\n2de week: 2 uur (Testen)\n3de week: 2 uur (Testen) \n4de week: Niks (uitwerktijd)\n5de week: 1 uur (Terugkoppeling)",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Sammy Peter"
     },
@@ -1881,7 +1881,7 @@
       },
       "kleur": "#7B68EE",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Kyria Kruize",
+      "notitie": "",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Kyria Kruize"
     },
@@ -1898,24 +1898,14 @@
       },
       "kleur": "#50C878",
       "status": "wel_inplannen",
-      "notitie": "Masterpsycholoog\nRB = Kawa Al Ali \n\nWerkt vanaf 30-10 3 dagen en 4 cliënten per dan. Dinsdag komterbij\nWil liever geen Cliënten die in Meerstad zelf wonen",
+      "notitie": "Wil liever geen Cliënten die in Meerstad zelf wonen",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Melany Lof"
     }
   },
   "laatst_bijgewerkt": "2026-12-07",
-  "opgeslagen_op": "2026-12-07T15:35:47",
+  "opgeslagen_op": "2026-12-07T15:45:08",
   "wijzigingen": [
-    {
-      "id": 44,
-      "tijdstip": "2026-10-20T08:54:55",
-      "regels": [
-        "Menzis: Beperkt inplannen → Prioriteit",
-        "Notitie bij Menzis: \"Maximaal 1 of 2 inplannen, daarna vragen aan Ids o…\" → \"Nu even veel inplannen\nHieronder Vallen\n- Anderzor…\"",
-        "Zilveren Kruis: Normaal → Beperkt inplannen",
-        "Notitie bij Zilveren Kruis: \"Kan ingepland worden maar liever niet te veel\nHier…\" → \"Alleen inplannen als het moet\nHieronder vallen:\n- …\""
-      ]
-    },
     {
       "id": 47,
       "tijdstip": "2026-10-23T09:31:16",
@@ -2355,6 +2345,29 @@
         "Functie van Lianne Grisnich- van Dijke: (geen) → GZ-psycholoog",
         "Functie van Linda Smit: (geen) → GZ-psycholoog",
         "Functie van Moenja Bouaoud: (geen) → GZ-psycholoog"
+      ]
+    },
+    {
+      "id": 107,
+      "tijdstip": "2026-12-07T15:45:08",
+      "regels": [
+        "Notitie bij Annemarie Speel: \"GZ-psycholoog in opleiding tot Psychotherapeut. \nW…\" → \"GZ-psycholoog in opleiding tot Psychotherapeut. \nW…\"",
+        "Notitie bij Barbara Loomans: \"Heeft voornamelijk eigen agenda in beheer. Kijken …\" → \"Heeft voornamelijk eigen agenda in beheer. Kijken …\"",
+        "Notitie bij Esmee Palamba: \"Master Psycholoog.\nRB = Sammy Peter\n\n6 Cliënten pe…\" → \"6 Cliënten per dag.\"",
+        "Notitie bij Eva Bollema: \"Master Psycholoog. \nRB = Marlous\" → \"LIefst maar 1 engelse intake per dag\"",
+        "Notitie bij Hanneke Ankersmit: \"GZ-Psycholoog\nMaandag 3 CL\nDinsdag en donderdag 5 …\" → \"Maandag 3 CL\nDinsdag en donderdag 5 CL\"",
+        "Notitie bij Hester van der Wal: (leeg) → \"Heeft eigen agenda in beheer. Komt zelf in de luch…\"",
+        "Notitie bij Joep van den Brink: \"Masterpsycholoog\nRB = Sammy Peter\n\n6 Cliënten op e…\" → \"6 Cliënten op een dag\nLET OP: Als er Werkbegeleidi…\"",
+        "Status van Johan Mostertman: Bijzonder inplannen → Niet inplannen",
+        "Notitie bij Johan Mostertman: \"GZ-psychloog - ZZPer\n\nVoornamelijke makkelijkere T…\" → \"GZ-psychloog - ZZPer\n\nVoornamelijke makkelijkere T…\"",
+        "Notitie bij Marlous Westra: \"GZ-Psycholoog.\nRegiebehandelaar van Eva\n\nEven adem…\" → \"Even adem pauze nodig voor intakes.\"",
+        "Notitie bij Melany Lof: \"NIeuwe GZ-Psycholoog (ZZP)\n\nWerkt maandag op Meers…\" → \"ZZP\n\nWerkt maandag op Meerstad en Vrijdag op HW me…\"",
+        "Notitie bij Monique Spakman: \"GZ-psycholoog\" → (leeg)",
+        "Notitie bij Peter Huls: \"Masterpsycholoog\nRB = Johan Mostertman\n\nIndien pro…\" → \"Indien problemen over de mail, Ids telefonisch con…\"",
+        "Notitie bij Tommy Rossen: \"RB = Sammy Peter\n\nOp het moment geen normale intak…\" → \"Op het moment geen normale intakes inplannen, Tomm…\"",
+        "Notitie bij Wesley Kruise: \"Masterpsycholoog\nRB = Kyria Kruize\" → (leeg)",
+        "Notitie bij Ytsje Van Stiphout-Oosterhaven: \"Masterpsycholoog\nRB = Kawa Al Ali \n\nWerkt vanaf 30…\" → \"Wil liever geen Cliënten die in Meerstad zelf wone…\"",
+        "Nieuwe app-versie beschikbaar: v1.3.0"
       ]
     }
   ]
