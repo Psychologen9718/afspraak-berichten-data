@@ -1025,6 +1025,26 @@
       "functie": "overig",
       "actief": true,
       "inplannen": true
+    },
+    "m058": {
+      "naam": "Fabiën Dreijer",
+      "functie": "behandelaar",
+      "actief": true,
+      "inplannen": true,
+      "locatie": "HW Mesdagstraat 64a",
+      "locaties_per_dag": {
+        "ma": null,
+        "di": null,
+        "wo": null,
+        "do": null,
+        "vr": null,
+        "za": null,
+        "zo": null
+      },
+      "kleur": "#4A90D9",
+      "status": "wel_inplannen",
+      "notitie": "Nieuwe Psycholoog. Regiebehandelaar is nog onbekend.",
+      "beroep": "Master Psycholoog"
     }
   },
   "locaties": [
@@ -1389,7 +1409,7 @@
       "belangrijk": true
     }
   ],
-  "volgnummer_teller": 108,
+  "volgnummer_teller": 109,
   "app_update": {
     "versie": "1.3.0",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1476,6 +1496,22 @@
       "notitie": "LIefst maar 1 engelse intake per dag",
       "beroep": "Master Psycholoog",
       "regiebehandelaar": "Marlous Westra"
+    },
+    "Fabiën Dreijer": {
+      "locatie": "HW Mesdagstraat 64a",
+      "locaties_per_dag": {
+        "ma": null,
+        "di": null,
+        "wo": null,
+        "do": null,
+        "vr": null,
+        "za": null,
+        "zo": null
+      },
+      "kleur": "#4A90D9",
+      "status": "wel_inplannen",
+      "notitie": "Nieuwe Psycholoog. Regiebehandelaar is nog onbekend.",
+      "beroep": "Master Psycholoog"
     },
     "Gillat Burkhardt-Bartov": {
       "locatie": "HW Mesdagstraat 64a",
@@ -1903,17 +1939,9 @@
       "regiebehandelaar": "Melany Lof"
     }
   },
-  "laatst_bijgewerkt": "2026-12-15",
-  "opgeslagen_op": "2026-12-15T10:32:13",
+  "laatst_bijgewerkt": "2026-12-18",
+  "opgeslagen_op": "2026-12-18T12:08:56",
   "wijzigingen": [
-    {
-      "id": 49,
-      "tijdstip": "2026-10-23T14:40:03",
-      "regels": [
-        "Notitie bij Eva Bollema: \"Master Psycholoog. \nRB = nog niet vastegesteld\" → \"Master Psycholoog. \nRB = Marlous\n\nIntakes vooral i…\"",
-        "Notitie bij Marlous Westra: \"GZ-Psycholoog.\" → \"GZ-Psycholoog.\nRegiebehandelaar van Eva\n\nBegint 1 …\""
-      ]
-    },
     {
       "id": 50,
       "tijdstip": "2026-10-23T14:41:52",
@@ -2359,6 +2387,13 @@
       "regels": [
         "Status van Marlous Westra: Niet inplannen → Wel inplannen",
         "Notitie bij Marlous Westra: \"Even adem pauze nodig voor intakes.\" → (leeg)"
+      ]
+    },
+    {
+      "id": 109,
+      "tijdstip": "2026-12-18T12:08:56",
+      "regels": [
+        "Nieuwe behandelaar toegevoegd: Fabiën Dreijer"
       ]
     }
   ]
