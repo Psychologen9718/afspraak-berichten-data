@@ -1407,9 +1407,16 @@
       "titel": "CZ INPLANNEN!",
       "tekst": "CZ kan normaliter alleen bij Master Psychologen maar voor nu tot het einde van het jaar ook bij GZ psychologen in verband met spreiding zorgplafond. In 2027 weer alleen Master Psychologen",
       "belangrijk": true
+    },
+    {
+      "id": 110,
+      "datum": "2026-12-18",
+      "titel": "Overdracht Ids/Belangrijke Zaken",
+      "tekst": "Goedemiddag Collega's\n\nNog een paar punten waar opgelet moet worden. \n- Of de overdracht van Fleur goed is verlopen en of alle cliënten nu terrecht komen\n- Hetzelffde voor de cliënten van Ruben\n- Dat Fabiën in haar eerste week cliënten ziet. Ik heb haar toegevoegd aan de Tool dus je kan haar implannen hiermee. Ga dit ook na bij Twan.\n- Dat er cliënten voor Willem-Jan worden ingepland, naar mijn weten start hij ook op 4 Januari. \n- Er kan een cliënt voor indaad worden ingepland bij Dion Tettero hem moet nog gevraagd worden welke dag hij werkt. \n- Vragen van Arbogezondheidscentrum kunnen worden doorgezet naar Twan of als twan ook afwezig is direct aan Kawa. \n- Intensieve behandeltrajecten afmeldingen of verzettingen kunnen worden verzet als deze buiten de noshow regeling is en kunnen laten staan als ze te laat zijn (Hiermee word het consult gewoon geregistreerd en gaat het van hun totaal af en hoef je dus niks te doen) STUUR NOOIT EEN NOSHOW NAAR EEN CLIËNT DIE EEN INTENSIEF BEHANDELTRAJECT HEEFT LOPEN\n- Cliënten die over facturen mailen kan je met twan overleggen, overleg ook hoe hij dit wil als hij ook weg is. vermoeden is dat je simpelweg kan sturen dat ze na de kerst reactie krijgen.",
+      "belangrijk": true
     }
   ],
-  "volgnummer_teller": 109,
+  "volgnummer_teller": 110,
   "app_update": {
     "versie": "1.3.0",
     "link": "https://bimreggz.sharepoint.com/sites/Secretariaat2/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FSecretariaat2%2FGedeelde%20documenten%2FWerkwijzen%2FInplannen%2FAfspraak%20Berichten%20Tool&viewid=7cbe840c%2D59cf%2D4aba%2Da404%2D0125500be9d1&FolderCTID=0x012000ECA9F7D0FD74544E9E6CEFE18409EBD8"
@@ -1940,7 +1947,7 @@
     }
   },
   "laatst_bijgewerkt": "2026-12-18",
-  "opgeslagen_op": "2026-12-18T15:24:54",
+  "opgeslagen_op": "2026-12-18T15:30:46",
   "wijzigingen": [
     {
       "id": 50,
